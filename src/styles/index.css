@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+:root {
+  --ff-bg-base: #0a0c10;
+  --ff-bg-panel: #11141a;
+  --ff-bg-elevated: #171b23;
+  --ff-bg-hover: #1e2430;
+  --ff-border: #232a36;
+  --ff-border-strong: #323c4e;
+  --ff-text-primary: #e6ebf2;
+  --ff-text-secondary: #97a3b6;
+  --ff-text-muted: #647084;
+  --ff-accent: #3b82f6;
+  --ff-accent-hover: #2563eb;
+  --ff-video-clip: #2563eb;
+  --ff-audio-clip: #0d9488;
+  --ff-text-clip: #7c3aed;
+  --ff-graphic-clip: #d97706;
+  --ff-danger: #ef4444;
+  --ff-success: #22c55e;
+  --ff-warning: #f59e0b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--ff-bg-base);
+  color: var(--ff-text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle pro-app scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d1015;
+}
+::-webkit-scrollbar-thumb {
+  background: #28303e;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a4659;
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid var(--ff-accent);
+  outline-offset: 1px;
+}
+
+/* Precision range sliders */
+input[type='range'].ff-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #232a36;
+  height: 4px;
+  border-radius: 2px;
+  cursor: pointer;
+}
+input[type='range'].ff-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+  background: #e6ebf2;
+  border: 1px solid #3b82f6;
+}
+input[type='range'].ff-slider::-moz-range-thumb {
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+  background: #e6ebf2;
+  border: 1px solid #3b82f6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

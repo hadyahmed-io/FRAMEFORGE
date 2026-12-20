@@ -1,0 +1,14 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+coverage/
+.vite/
+.env
+.env.*
+*.local
+*.log
+.DS_Store
+Thumbs.db
